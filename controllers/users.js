@@ -12,7 +12,7 @@ module.exports.register = async (req,res,next)=>{
     req.login(registeredUser,err=>{
         if(err){return next(err);}
         req.flash('success','Welcome to Yelp-camp');
-        res.redirect('/campgrounds');
+        res.redirect('/');
     })
     }catch(e){
         req.flash('error','User already exists');
